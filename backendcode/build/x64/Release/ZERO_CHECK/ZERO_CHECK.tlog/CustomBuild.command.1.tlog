@@ -1,0 +1,10 @@
+^C:\CODE\DSA_SEM_PROJECT\BACKENDCODE\BUILD\CMAKEFILES\2A399DD315E5A48A2B7795ECDABDB184\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Code/dsa_sem_project/backendcode -BC:/Code/dsa_sem_project/backendcode/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Code/dsa_sem_project/backendcode/build/BankLedger.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,19 @@
+{
+  "version": "0.2.1",
+  "defaults": {},
+  "configurations": [
+    {
+      "type": "dll",
+      "exe": "",
+      "project": "CMakeLists.txt",
+      "projectTarget": "bank_ledger.dll (flutter_ffi\\bank_ledger.dll)",
+      "name": "bank_ledger.dll (flutter_ffi\\bank_ledger.dll)"
+    },
+    {
+      "type": "default",
+      "project": "CMakeLists.txt",
+      "projectTarget": "bank_ledger_test.exe (test_bin\\bank_ledger_test.exe)",
+      "name": "bank_ledger_test.exe (test_bin\\bank_ledger_test.exe)"
+    }
+  ]
+}

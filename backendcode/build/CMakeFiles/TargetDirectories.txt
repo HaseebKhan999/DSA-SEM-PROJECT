@@ -1,0 +1,4 @@
+C:/Code/dsa_sem_project/backendcode/build/CMakeFiles/bank_ledger_ffi.dir
+C:/Code/dsa_sem_project/backendcode/build/CMakeFiles/bank_ledger_test.dir
+C:/Code/dsa_sem_project/backendcode/build/CMakeFiles/ALL_BUILD.dir
+C:/Code/dsa_sem_project/backendcode/build/CMakeFiles/ZERO_CHECK.dir

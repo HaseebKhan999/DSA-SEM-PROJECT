@@ -1,0 +1,12 @@
+{
+  "version": "0.2.1",
+  "defaults": {},
+  "configurations": [
+    {
+      "type": "default",
+      "project": "backendcode\\CMakeLists.txt",
+      "projectTarget": "bank_ledger.dll (flutter_ffi\\bank_ledger.dll)",
+      "name": "bank_ledger.dll (flutter_ffi\\bank_ledger.dll)"
+    }
+  ]
+}

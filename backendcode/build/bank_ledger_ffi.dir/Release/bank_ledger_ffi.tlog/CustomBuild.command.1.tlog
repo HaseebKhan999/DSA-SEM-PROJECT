@@ -1,0 +1,10 @@
+^C:\CODE\DSA_SEM_PROJECT\BACKENDCODE\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Code/dsa_sem_project/backendcode -BC:/Code/dsa_sem_project/backendcode/build --check-stamp-file C:/Code/dsa_sem_project/backendcode/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

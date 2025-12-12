@@ -1,0 +1,5 @@
+C:/Code/dsa_sem_project/backendcode/build/bank_ledger_ffi.dir/MinSizeRel/transaction.obj
+C:/Code/dsa_sem_project/backendcode/build/bank_ledger_ffi.dir/MinSizeRel/linked_list.obj
+C:/Code/dsa_sem_project/backendcode/build/bank_ledger_ffi.dir/MinSizeRel/stack.obj
+C:/Code/dsa_sem_project/backendcode/build/bank_ledger_ffi.dir/MinSizeRel/bank_ledger.obj
+C:/Code/dsa_sem_project/backendcode/build/bank_ledger_ffi.dir/MinSizeRel/ffi_bridge.obj

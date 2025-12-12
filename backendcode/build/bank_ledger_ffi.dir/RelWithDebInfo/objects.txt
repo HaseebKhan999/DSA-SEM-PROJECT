@@ -1,0 +1,5 @@
+C:/Code/dsa_sem_project/backendcode/build/bank_ledger_ffi.dir/RelWithDebInfo/transaction.obj
+C:/Code/dsa_sem_project/backendcode/build/bank_ledger_ffi.dir/RelWithDebInfo/linked_list.obj
+C:/Code/dsa_sem_project/backendcode/build/bank_ledger_ffi.dir/RelWithDebInfo/stack.obj
+C:/Code/dsa_sem_project/backendcode/build/bank_ledger_ffi.dir/RelWithDebInfo/bank_ledger.obj
+C:/Code/dsa_sem_project/backendcode/build/bank_ledger_ffi.dir/RelWithDebInfo/ffi_bridge.obj
